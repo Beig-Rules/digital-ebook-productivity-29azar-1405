@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>کتاب بهره‌وری فارسی</title>
+  <style>
+    :root{--bg:#fff;--text:#111;--muted:#666;--accent:#000;--border:#e5e5e5;--card:#fafafa}
+    [data-theme=dark]{--bg:#0a0a0a;--text:#f5f5f5;--muted:#a0a0a0;--accent:#fff;--border:#222;--card:#141414}
+    *{box-sizing:border-box;margin:0;padding:0}
+    body{font-family:"Vazirmatn",system-ui,sans-serif;background:var(--bg);color:var(--text);line-height:1.7}
+    header{padding:1.5rem 2rem;display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid var(--border);position:sticky;top:0;background:var(--bg)}
+    .logo{font-weight:700}
+    .theme-toggle{background:none;border:1px solid var(--border);padding:.4rem .8rem;border-radius:6px;cursor:pointer;color:var(--text)}
+    .hero{max-width:780px;margin:4rem auto;padding:0 2rem;text-align:center}
+    .hero h1{font-size:clamp(2rem,5vw,3.2rem);font-weight:800;margin-bottom:1rem}
+    .hero p{color:var(--muted);margin-bottom:2rem}
+    .btn{display:inline-block;background:var(--accent);color:var(--bg);padding:.9rem 2.2rem;border-radius:8px;text-decoration:none;font-weight:600}
+    section{max-width:800px;margin:0 auto 3rem;padding:0 2rem}
+    .benefits{display:grid;grid-template-columns:1fr 1fr;gap:1rem}
+    .card{background:var(--card);border:1px solid var(--border);border-radius:12px;padding:1.25rem}
+    .price-box{background:var(--card);border:1px solid var(--border);border-radius:16px;padding:2rem;text-align:center;margin:2rem 0}
+    .price{font-size:2.5rem;font-weight:800;margin:1rem 0}
+    footer{text-align:center;padding:2rem;color:var(--muted);border-top:1px solid var(--border)}
+    @media(max-width:600px){.benefits{grid-template-columns:1fr}}
+  </style>
+</head>
+<body>
+  <header>
+    <div class="logo">بهره‌وری هوشمند</div>
+    <button class="theme-toggle" onclick="toggleTheme()">تم</button>
+  </header>
+  <section class="hero">
+    <h1>کتاب الکترونیک بهره‌وری فارسی</h1>
+    <p>۱۲۰ صفحه راهکار عملی برای افزایش تمرکز، مدیریت زمان و ساخت عادت‌های پایدار. نوشته‌شده توسط متخصص فارسی.</p>
+    <a href="#buy" class="btn">خرید فوری — ۱۸۹ هزار تومان</a>
+  </section>
+  <section>
+    <h2>چه چیزی داخل کتاب است؟</h2>
+    <div class="benefits">
+      <div class="card"><h3>سیستم بهره‌وری</h3><p>روش ساده و قابل اجرا برای کارمندان مشغول.</p></div>
+      <div class="card"><h3>قالب‌های آماده</h3><p>چک‌لیست روزانه، هفتگی و ماهانه.</p></div>
+      <div class="card"><h3>مطالعه موردی</h3><p>بر اساس تجربه کاری فریلنسرهای ایرانی.</p></div>
+      <div class="card"><h3>به‌روزرسانی رایگان</h3><p>نسخه‌های آینده را مجانی دریافت کنید.</p></div>
+    </div>
+  </section>
+  <section id="buy">
+    <div class="price-box">
+      <h2>خرید فوری</h2>
+      <div class="price">۱۸۹،۰۰۰ تومان</div>
+      <p>فرمت PDF + EPUB | دانلود فوری پس از پرداخت</p>
+      <a href="#" class="btn" style="margin-top:1rem">افزودن به سبد خرید</a>
+    </div>
+  </section>
+  <footer>© 1405 — One-Page Studio</footer>
+  <script>
+    function toggleTheme(){const h=document.documentElement;h.setAttribute('data-theme',h.getAttribute('data-theme')==='dark'?'light':'dark')}
+    if(window.matchMedia('(prefers-color-scheme:dark)').matches)document.documentElement.setAttribute('data-theme','dark');
+  </script>
+</body>
+</html>
